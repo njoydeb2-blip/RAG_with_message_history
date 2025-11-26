@@ -1,0 +1,16 @@
+langchain
+python-dotenv
+langchain_community
+pypdf
+bs4
+arxiv
+PyMuPDF
+wikipedia
+langchain_text_splitters
+sentence_transformers
+langchain_huggingface
+langchain_chroma
+faiss-cpu
+streamlit
+langchain-classic
+langchain-cerebras
